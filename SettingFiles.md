@@ -5,7 +5,7 @@ A list of the settings file is as follows:
 1. SIGVerseConfig / Handyman / PlaybackXX.dat
 
 For configuration files of SIGVerse please refer to following website.  
-https://github.com/RoboCupatHomeSim/common-unity/wiki/SettingFiles
+https://github.com/RoboCupatHomeSim/common-unity2/wiki/SettingFiles
 
 
 # HandymanConfig.json

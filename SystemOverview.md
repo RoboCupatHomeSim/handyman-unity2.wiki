@@ -4,7 +4,7 @@ The system overview of the Handyman is described below.
 
 The system configuration for this competitive challenge is outlined below.
 
-![System](https://github.com/RoboCupatHomeSim/handyman-unity/wiki/images/handyman-system.jpg)
+![System](https://github.com/RoboCupatHomeSim/handyman-unity2/wiki/images/handyman-system.jpg)
 
 
 The Windows computer runs the Handyman program. The Handyman program has been created in Unity.  
@@ -68,4 +68,4 @@ Basically please put the grasped object on a desk or the like.
 However, if the destination is a person, move the arm so that the center of the grasped object is
 within the sphere of the following image.
 
-![destinationSphere](https://github.com/RoboCupatHomeSim/handyman-unity/wiki/images/destination-sphere-of-human-avatar.jpg)
+![destinationSphere](https://github.com/RoboCupatHomeSim/handyman-unity2/wiki/images/destination-sphere-of-human-avatar.jpg)

@@ -1,6 +1,6 @@
 Fundamentally, the camera shall track the robot in the screen as shown below.
 
-![System](https://github.com/RoboCupatHomeSim/handyman-unity/wiki/images/handyman-screen.png)
+![System](https://github.com/RoboCupatHomeSim/handyman-unity2/wiki/images/handyman-screen.png)
 
 
 1. Status information  
