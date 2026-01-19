@@ -1,11 +1,11 @@
-A list of the settings file is as follows:
+A list of the settings files is as follows:
 1. SIGVerseConfig / Handyman / HandymanConfig.json
 1. SIGVerseConfig / Handyman / EnvironmentInfoXX.json
 1. SIGVerseConfig / Handyman / AvatarMotionsXX.dat
 1. SIGVerseConfig / Handyman / HandymanScore.txt
 1. SIGVerseConfig / Handyman / PlaybackXX.dat
 
-For configuration files of SIGVerse please refer to following website.  
+For SIGVerse configuration files, please refer to the following page.  
 https://github.com/RoboCupatHomeSim/common-unity2/wiki/SettingFiles
 
 
@@ -25,13 +25,13 @@ HandymanConfig.json is a dedicated Handyman settings file.
 </tr>
 <tr>
   <td> 3 </td><td> maxNumberOfTrials </td><td> int </td><td> 15 </td>
-  <td> Max number of the trials </td>
+  <td> Maximum number of trials </td>
 </tr>
 <tr>
   <td> 4 </td><td> isScoreFileRead </td><td> bool </td><td> false </td>
   <td> Read HandymanScore.txt or not. <br>
   It is for recovery in case of some failure. <br>
-  <strong>true:</strong> Start from the continuation of the score file. <br>
+  <strong>true:</strong> Resume from the score file. <br>
   <strong>false:</strong> Normal mode. </td>
 </tr>
 <tr>
@@ -52,7 +52,7 @@ HandymanConfig.json is a dedicated Handyman settings file.
   <td> 7 </td><td> playbackType </td><td> int </td><td> 1 </td>
   <td> Playback mode <br>
   <strong>1:</strong> Record motions of scene objects. <br>
-  <strong>2:</strong> Play the recorded motions. It is debug mode.</td>
+  <strong>2:</strong> Play the recorded motions. This is debug mode.</td>
 </tr>
 <tr>
   <td> 8 </td><td> bgmVolume </td><td> float </td><td> 0.01 </td>
@@ -61,7 +61,7 @@ HandymanConfig.json is a dedicated Handyman settings file.
 <tr>
   <td> 9 </td><td> reduceLoadInDataGen </td><td> bool </td><td> true </td>
   <td> Reduce the load of the robot's sensor data or not when generating competition data. <br>
-  (The generating competition data means isGraspableObjectsPositionRandom=true) <br>
+  (Generating competition data means setting isGraspableObjectsPositionRandom=true.) <br>
   This parameter is used to avoid a lot of robot sensor data flowing and slowing down the PC performance. <br>
   <strong>true:</strong> Reduce the robot's sensor data when generating competition data. <br>
   <strong>false:</strong> Same as always. </td>
@@ -103,7 +103,7 @@ AvatarMotionsXX.dat is a file output by the Handyman app that records the avatar
 HandymanScore.txt is a file recording the score output by the Handyman app.  
 This file records the score for the first task on the first line and the score for the second task on the second line.
 
-An example of the HandymanScore.txt is as follows.
+An example of HandymanScore.txt is as follows.
 
 ```
 70
@@ -112,7 +112,7 @@ An example of the HandymanScore.txt is as follows.
 20
 ```
 
-The HandymanScore.txt file is fundamentally output to record the score, but a file already including scores can be used to start the next competitive task if isScoreFileUsed is **true** in HandymanConfig.json.
+The HandymanScore.txt file is fundamentally output to record the score, but a file already including scores can be used to start the next competitive task if isScoreFileRead is **true** in HandymanConfig.json.
 
 
 # PlaybackXX.dat
