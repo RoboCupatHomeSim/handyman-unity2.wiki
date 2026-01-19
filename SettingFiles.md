@@ -21,7 +21,7 @@ HandymanConfig.json is a dedicated Handyman settings file.
 </tr>
 <tr>
   <td> 2 </td><td> sessionTimeLimit </td><td> int </td><td> 600 </td>
-  <td> Time limit of each session </td>
+  <td> Time limit of each session (seconds) </td>
 </tr>
 <tr>
   <td> 3 </td><td> maxNumberOfTrials </td><td> int </td><td> 15 </td>
