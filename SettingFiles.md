@@ -1,7 +1,8 @@
 A list of the settings file is as follows:
 1. SIGVerseConfig / Handyman / HandymanConfig.json
-1. SIGVerseConfig / Handyman / HandymanScore.txt
 1. SIGVerseConfig / Handyman / EnvironmentInfoXX.json
+1. SIGVerseConfig / Handyman / AvatarMotionsXX.dat
+1. SIGVerseConfig / Handyman / HandymanScore.txt
 1. SIGVerseConfig / Handyman / PlaybackXX.dat
 
 For configuration files of SIGVerse please refer to following website.  
@@ -68,23 +69,6 @@ HandymanConfig.json is a dedicated Handyman settings file.
 </table>
 
 
-# HandymanScore.txt
-
-HandymanScore.txt is a file recording the score output by the Handyman app.  
-This file records the score for the first task on the first line and the score for the second task on the second line.
-
-An example of the HandymanScore.txt is as follows.
-
-```
-70
-100
-60
-20
-```
-
-The HandymanScore.txt file is fundamentally output to record the score, but a file already including scores can be used to start the next competitive task if isScoreFileUsed is **true** in HandymanConfig.json.
-
-
 # EnvironmentInfoXX.json
 
 EnvironmentInfoXX.json is a file recording information about relocatable objects output by the Handyman app.  
@@ -112,6 +96,24 @@ The items in the file are as follows.
 # AvatarMotionsXX.dat
 
 AvatarMotionsXX.dat is a file output by the Handyman app that records the avatar's motions.
+
+
+# HandymanScore.txt
+
+HandymanScore.txt is a file recording the score output by the Handyman app.  
+This file records the score for the first task on the first line and the score for the second task on the second line.
+
+An example of the HandymanScore.txt is as follows.
+
+```
+70
+100
+60
+20
+```
+
+The HandymanScore.txt file is fundamentally output to record the score, but a file already including scores can be used to start the next competitive task if isScoreFileUsed is **true** in HandymanConfig.json.
+
 
 # PlaybackXX.dat
 
