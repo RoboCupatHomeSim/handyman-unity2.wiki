@@ -95,7 +95,8 @@ The items in the file are as follows.
 
 # AvatarMotionsXX.dat
 
-AvatarMotionsXX.dat is a file output by the Handyman app that records the avatar's motions.
+AvatarMotionsXX.dat is a file recording the time-series motion data of the human avatar output by the Handyman app.  
+**XX** in the file name is the attempt number of the task. AvatarMotions01.dat would be the name of the file for the first attempt of a task.  
 
 
 # HandymanScore.txt
