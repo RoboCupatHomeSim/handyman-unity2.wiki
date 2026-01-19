@@ -7,22 +7,22 @@ The system configuration for this competitive challenge is outlined below.
 ![System](https://github.com/RoboCupatHomeSim/handyman-unity2/wiki/images/handyman-system.jpg)
 
 
-The Windows computer runs the Handyman program. The Handyman program has been created in Unity.  
+The Windows computer runs the Handyman app. The Handyman app has been created in Unity.  
 The Ubuntu computer runs the rosbridge server, the SIGVerse rosbridge server, and the robot controller created by the competition participants.
 
-The Handyman program and robot controller communicate through the basic rosbridge server, but communication with a large amount of data (sensor data, etc.) is transmitted through the SIGVerse rosbridge server.
+The Handyman app and robot controller communicate through the basic rosbridge server, but communication with a large amount of data (sensor data, etc.) is transmitted through the SIGVerse rosbridge server.
 
-In the Handyman program, robots move in accordance with the instructions from the robot controller when the human avatar issues commands to the robot.
-The robot controller sends ROS messages such as Twist and JointTrajectory to the Handyman program to move the robot in the Handyman program.
+In the Handyman app, robots move in accordance with the instructions from the robot controller when the human avatar issues commands to the robot.
+The robot controller sends ROS messages such as Twist and JointTrajectory to the Handyman app to move the robot in the Handyman app.
 
-The Handyman program distributes JointState, TF, sensor information, and other ROS messages at a regular interval to the Robot Controller.
+The Handyman app distributes JointState, TF, sensor information, and other ROS messages at a regular interval to the Robot Controller.
 
 
 # Flow of the competition
 
 The flow of the competition is outlined below.
 1. Launch the robot controller, the SIGVerse rosbridge, etc on Ubuntu side.
-1. Launch the Handyman program on Windows side.
+1. Launch the Handyman app on Windows side.
 1. Initialize the position and direction of the robot and object to grasp.
 1. The avatar sends the **“Are_you_ready?”** message to the robot.  
 And **“Environment”** message is sent at the same time.

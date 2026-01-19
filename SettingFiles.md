@@ -70,7 +70,7 @@ HandymanConfig.json is a dedicated Handyman settings file.
 
 # HandymanScore.txt
 
-HandymanScore.txt is a file recording the score output by the Handyman program.  
+HandymanScore.txt is a file recording the score output by the Handyman app.  
 This file records the score for the first task on the first line and the score for the second task on the second line.
 
 An example of the HandymanScore.txt is as follows.
@@ -87,7 +87,7 @@ The HandymanScore.txt file is fundamentally output to record the score, but a fi
 
 # EnvironmentInfoXX.json
 
-EnvironmentInfoXX.json is a file recording information about relocatable objects output by the Handyman program.  
+EnvironmentInfoXX.json is a file recording information about relocatable objects output by the Handyman app.  
 The names of objects to grasp as well as the position and orientation of the graspable objects and other information are saved in the JSON format.  
 **XX** in the file name is the attempt number of the task. EnvironmentInfo01.json would be the name of the file for the first attempt of a task.  
 
@@ -111,11 +111,11 @@ The items in the file are as follows.
 
 # AvatarMotionsXX.dat
 
-AvatarMotionsXX.dat is a file output by the Handyman application that records the avatar’s motions.
+AvatarMotionsXX.dat is a file output by the Handyman app that records the avatar's motions.
 
 # PlaybackXX.dat
 
-PlaybackXX.dat is the file recording the movement of objects during the competitive task output by the Handyman program.  
+PlaybackXX.dat is the file recording the movement of objects during the competitive task output by the Handyman app.  
 This is a time-series data file that primarily records the position and orientation of objects that can be moved (robot, graspable objects, non-kinematic objects, etc.).  
 This file is used to replay and confirm the movements of the robot that have been recorded.
 
@@ -123,5 +123,5 @@ This file is used to replay and confirm the movements of the robot that have bee
 
 This file is output if playbackType in HandymanConfig.json is **1**.
 
-If playbackType is **2** in HandymanConfig.json, the program loads Playback**00**.dat to play back the robot and movement of the objects in the scene that have been recorded.  
+If playbackType is **2** in HandymanConfig.json, the app loads Playback**00**.dat to play back the robot and movement of the objects in the scene that have been recorded.  
 Therefore, if you would like to replay attempt 12 of a task, rename Playback12.dat in which the information has been recorded as Playback00.dat to use that file for playback.
