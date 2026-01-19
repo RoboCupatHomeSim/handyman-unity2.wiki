@@ -6,8 +6,8 @@ The position of the objects and the grasping target will be determined automatic
 Note that EnvironmentInfo**01**.json and AvatarMotions**01**.dat will be updated when you perform the following data generation procedure.
 
 The specific steps are as follows.  
-1. Set the isGraspableObjectsPositionRandom in HandymanConfig.json to **true**.
-1. Enables the root object of the layout you want to use in the Unity scene.  
+1. Set isGraspableObjectsPositionRandom to **true** in HandymanConfig.json.
+1. Enable the root object of the layout you want to use in the Unity scene.  
 e.g. Layout2020HM01  
 ![EnableLayout](https://github.com/RoboCupatHomeSim/handyman-unity2/wiki/images/enable-layout.png)
 1. If necessary, move cubes named GraspingCandidatesPositionXX in the Unity scene.  
@@ -15,7 +15,7 @@ e.g. Layout2020HM01/GraspingCandidatesPositions/Lobby/GraspingCandidatesPosition
 Graspable objects will be randomly placed at the position of these cubes.
 1. Enable the graspable objects you want to use.  
 e.g. GraspingCandidates/white_cup#1  
-\* If the number of grasping candidates is more than the number of grasping candidates positions, an error will occur.
+\* If the number of grasping candidates exceeds the number of grasping-candidate positions, an error will occur.
 1. Start a ROS application.
 1. Run Handyman.  
 Please control the human avatar when necessary. Press "1" in the Game view to start controlling Ethan, "2" to start controlling EthanWoman. It is easier to control when both Scene view and Game view are displayed.  

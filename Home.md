@@ -13,4 +13,5 @@ Welcome to the handyman-unity2 wiki! :bowtie:
 - [Screen](Screen)
 - [ROS Message](https://github.com/RoboCupatHomeSim/ros2-competition-msgs/wiki/RosMessage-Handyman) (Jump to another wiki page)
 - [Setting Files](SettingFiles)
-- [Advanced Execution Procedures](AdvancedExecutionProcedures)
+- [How to Create Tasks](TaskCreation)
+- [Advanced Usage](AdvancedUsage)
