@@ -102,7 +102,7 @@ AvatarMotionsXX.dat is a file recording the time-series motion data of the human
 # HandymanScore.txt
 
 HandymanScore.txt is a file recording the score output by the Handyman app.  
-This file records the score for the first task on the first line and the score for the second task on the second line.
+Each line records the score for one task (line 1 for task 1, line 2 for task 2, and so on).
 
 An example of HandymanScore.txt is as follows.
 
