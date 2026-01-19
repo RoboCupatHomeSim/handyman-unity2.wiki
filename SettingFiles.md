@@ -124,7 +124,5 @@ This file is used to replay and confirm the movements of the robot that have bee
 
 **XX** in the file name is the attempt number of the task. Playback01.dat would be the name of the file for the first attempt of a task.
 
-This file is output if playbackType in HandymanConfig.json is **1**.
-
-If playbackType is **2** in HandymanConfig.json, the app loads Playback**00**.dat to play back the robot and movement of the objects in the scene that have been recorded.  
-Therefore, if you would like to replay attempt 12 of a task, rename Playback12.dat in which the information has been recorded as Playback00.dat to use that file for playback.
+When playbackType in HandymanConfig.json is set to **1**, this file is output.  
+When playbackType in HandymanConfig.json is set to **2**, the application reads this file and plays back the recorded motions of the robot and the objects in the scene.
