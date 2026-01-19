@@ -43,7 +43,7 @@ The robot then should look for the new object.
 1. The robot sends the **"Object_grasped"** message to the avatar.
 1. The avatar checks whether the grasped object is correct.  
 If it is successful, a score is added.  
-If it fails, the task ends and the session moves on to the next one.
+If it is unsuccessful, the task ends and the session moves on to the next one.
 1. The robot carries out the instruction after grasping.
 1. The robot sends the **"Task_finished"** message to the avatar.
 1. The avatar checks the achievement condition of the target behavior.   
