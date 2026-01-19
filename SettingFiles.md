@@ -109,6 +109,9 @@ The items in the file are as follows.
 | 7 | graspablesPositions   | Position of the graspable objects |
 | 8 | destinationsPositions | Position of the destinations |
 
+# AvatarMotionsXX.dat
+
+AvatarMotionsXX.dat is a file output by the Handyman application that records the avatar’s motions.
 
 # PlaybackXX.dat
 
