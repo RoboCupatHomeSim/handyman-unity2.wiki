@@ -1,4 +1,7 @@
-Welcome to the handyman-unity2 wiki! :bowtie:
+Welcome to the handyman-unity2 wiki!
+
+In this task, the robot grasps an object specified in natural language and delivers it to a designated location.  
+This task focuses on natural language understanding.
 
 ![System](https://github.com/RoboCupatHomeSim/handyman-unity2/wiki/images/handyman-system.jpg)
 
